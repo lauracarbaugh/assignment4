@@ -1,0 +1,109 @@
+2026-11-26 21:24:46,431 - INFO - Logging configuration successful
+2026-11-26 21:25:10,953 - INFO - Logging configuration successful
+2026-11-26 21:32:05,413 - INFO - Starting scoring with ExactMatchScorer
+2026-11-26 21:32:05,413 - INFO - Dataset: data/annotated-index-test-sample.tsv
+2026-11-26 21:32:05,413 - INFO - Threshold: 0.5000
+2026-11-26 21:32:05,427 - INFO - Scored 10,000 name pairs
+2026-11-26 21:32:05,439 - INFO - Scored 20,000 name pairs
+2026-11-26 21:32:05,451 - INFO - Scored 30,000 name pairs
+2026-11-26 21:32:05,463 - INFO - Scored 40,000 name pairs
+2026-11-26 21:32:05,475 - INFO - Scored 50,000 name pairs
+2026-11-26 21:32:05,475 - INFO - Finished scoring 50,000 name pairs
+2026-11-26 21:36:40,716 - INFO - Starting Jaccard training scoring
+2026-11-26 21:36:40,717 - INFO - Training dataset: data/annotated-index-train-sample.tsv
+2026-11-26 21:36:40,743 - INFO - Jaccard training: scored 10,000 name pairs
+2026-11-26 21:36:40,768 - INFO - Jaccard training: scored 20,000 name pairs
+2026-11-26 21:36:40,794 - INFO - Jaccard training: scored 30,000 name pairs
+2026-11-26 21:36:40,820 - INFO - Jaccard training: scored 40,000 name pairs
+2026-11-26 21:36:40,845 - INFO - Jaccard training: scored 50,000 name pairs
+2026-11-26 21:36:40,871 - INFO - Jaccard training: scored 60,000 name pairs
+2026-11-26 21:36:40,897 - INFO - Jaccard training: scored 70,000 name pairs
+2026-11-26 21:36:40,965 - INFO - Jaccard training: scored 80,000 name pairs
+2026-11-26 21:36:40,996 - INFO - Jaccard training: scored 90,000 name pairs
+2026-11-26 21:36:41,020 - INFO - Jaccard training: scored 100,000 name pairs
+2026-11-26 21:36:41,044 - INFO - Jaccard training: scored 110,000 name pairs
+2026-11-26 21:36:41,070 - INFO - Jaccard training: scored 120,000 name pairs
+2026-11-26 21:36:41,096 - INFO - Jaccard training: scored 130,000 name pairs
+2026-11-26 21:36:41,120 - INFO - Jaccard training: scored 140,000 name pairs
+2026-11-26 21:36:41,145 - INFO - Jaccard training: scored 150,000 name pairs
+2026-11-26 21:36:41,171 - INFO - Jaccard training: scored 160,000 name pairs
+2026-11-26 21:36:41,197 - INFO - Jaccard training: scored 170,000 name pairs
+2026-11-26 21:36:41,221 - INFO - Jaccard training: scored 180,000 name pairs
+2026-11-26 21:36:41,247 - INFO - Jaccard training: scored 190,000 name pairs
+2026-11-26 21:36:41,272 - INFO - Jaccard training: scored 200,000 name pairs
+2026-11-26 21:36:41,272 - INFO - Finished Jaccard training scoring: 200,000 name pairs
+2026-11-26 21:36:41,792 - INFO - Optimal Jaccard threshold: 0.7222
+2026-11-26 21:36:41,794 - INFO - Starting scoring with JaccardSimilarityScorer
+2026-11-26 21:36:41,794 - INFO - Dataset: data/annotated-index-test-sample.tsv
+2026-11-26 21:36:41,794 - INFO - Threshold: 0.7222
+2026-11-26 21:36:41,822 - INFO - Scored 10,000 name pairs
+2026-11-26 21:36:41,852 - INFO - Scored 20,000 name pairs
+2026-11-26 21:36:41,881 - INFO - Scored 30,000 name pairs
+2026-11-26 21:36:41,910 - INFO - Scored 40,000 name pairs
+2026-11-26 21:36:41,937 - INFO - Scored 50,000 name pairs
+2026-11-26 21:36:41,937 - INFO - Finished scoring 50,000 name pairs
+2026-11-26 21:37:07,072 - INFO - Starting Levenshtein training scoring
+2026-11-26 21:37:07,073 - INFO - Training dataset: data/annotated-index-train-sample.tsv
+2026-11-26 21:37:07,095 - INFO - Levenshtein training: scored 10,000 name pairs
+2026-11-26 21:37:07,111 - INFO - Levenshtein training: scored 20,000 name pairs
+2026-11-26 21:37:07,125 - INFO - Levenshtein training: scored 30,000 name pairs
+2026-11-26 21:37:07,140 - INFO - Levenshtein training: scored 40,000 name pairs
+2026-11-26 21:37:07,154 - INFO - Levenshtein training: scored 50,000 name pairs
+2026-11-26 21:37:07,169 - INFO - Levenshtein training: scored 60,000 name pairs
+2026-11-26 21:37:07,183 - INFO - Levenshtein training: scored 70,000 name pairs
+2026-11-26 21:37:07,197 - INFO - Levenshtein training: scored 80,000 name pairs
+2026-11-26 21:37:07,212 - INFO - Levenshtein training: scored 90,000 name pairs
+2026-11-26 21:37:07,226 - INFO - Levenshtein training: scored 100,000 name pairs
+2026-11-26 21:37:07,241 - INFO - Levenshtein training: scored 110,000 name pairs
+2026-11-26 21:37:07,255 - INFO - Levenshtein training: scored 120,000 name pairs
+2026-11-26 21:37:07,269 - INFO - Levenshtein training: scored 130,000 name pairs
+2026-11-26 21:37:07,283 - INFO - Levenshtein training: scored 140,000 name pairs
+2026-11-26 21:37:07,298 - INFO - Levenshtein training: scored 150,000 name pairs
+2026-11-26 21:37:07,313 - INFO - Levenshtein training: scored 160,000 name pairs
+2026-11-26 21:37:07,331 - INFO - Levenshtein training: scored 170,000 name pairs
+2026-11-26 21:37:07,346 - INFO - Levenshtein training: scored 180,000 name pairs
+2026-11-26 21:37:07,361 - INFO - Levenshtein training: scored 190,000 name pairs
+2026-11-26 21:37:07,375 - INFO - Levenshtein training: scored 200,000 name pairs
+2026-11-26 21:37:07,375 - INFO - Finished Levenshtein training scoring: 200,000 name pairs
+2026-11-26 21:37:07,843 - INFO - Optimal Levenshtein threshold: 0.6364
+2026-11-26 21:37:07,844 - INFO - Starting scoring with LevenshteinScorer
+2026-11-26 21:37:07,844 - INFO - Dataset: data/annotated-index-test-sample.tsv
+2026-11-26 21:37:07,844 - INFO - Threshold: 0.6364
+2026-11-26 21:37:07,863 - INFO - Scored 10,000 name pairs
+2026-11-26 21:37:07,880 - INFO - Scored 20,000 name pairs
+2026-11-26 21:37:07,896 - INFO - Scored 30,000 name pairs
+2026-11-26 21:37:07,913 - INFO - Scored 40,000 name pairs
+2026-11-26 21:37:07,931 - INFO - Scored 50,000 name pairs
+2026-11-26 21:37:07,931 - INFO - Finished scoring 50,000 name pairs
+2026-11-26 21:41:49,765 - INFO - Starting TF-IDF cosine similarity scoring
+2026-11-26 21:41:49,765 - INFO - Dataset: data/annotated-index-train-sample.tsv
+2026-11-26 21:41:50,138 - INFO - TF-IDF: scored 10,000 name pairs
+2026-11-26 21:41:50,146 - INFO - TF-IDF: scored 20,000 name pairs
+2026-11-26 21:41:50,161 - INFO - TF-IDF: scored 30,000 name pairs
+2026-11-26 21:41:50,170 - INFO - TF-IDF: scored 40,000 name pairs
+2026-11-26 21:41:50,186 - INFO - TF-IDF: scored 50,000 name pairs
+2026-11-26 21:41:50,195 - INFO - TF-IDF: scored 60,000 name pairs
+2026-11-26 21:41:50,204 - INFO - TF-IDF: scored 70,000 name pairs
+2026-11-26 21:41:50,215 - INFO - TF-IDF: scored 80,000 name pairs
+2026-11-26 21:41:50,227 - INFO - TF-IDF: scored 90,000 name pairs
+2026-11-26 21:41:50,238 - INFO - TF-IDF: scored 100,000 name pairs
+2026-11-26 21:41:50,247 - INFO - TF-IDF: scored 110,000 name pairs
+2026-11-26 21:41:50,256 - INFO - TF-IDF: scored 120,000 name pairs
+2026-11-26 21:41:50,265 - INFO - TF-IDF: scored 130,000 name pairs
+2026-11-26 21:41:50,274 - INFO - TF-IDF: scored 140,000 name pairs
+2026-11-26 21:41:50,283 - INFO - TF-IDF: scored 150,000 name pairs
+2026-11-26 21:41:50,292 - INFO - TF-IDF: scored 160,000 name pairs
+2026-11-26 21:41:50,301 - INFO - TF-IDF: scored 170,000 name pairs
+2026-11-26 21:41:50,309 - INFO - TF-IDF: scored 180,000 name pairs
+2026-11-26 21:41:50,319 - INFO - TF-IDF: scored 190,000 name pairs
+2026-11-26 21:41:50,327 - INFO - TF-IDF: scored 200,000 name pairs
+2026-11-26 21:41:50,327 - INFO - Finished TF-IDF scoring: 200,000 name pairs
+2026-11-26 21:41:50,893 - INFO - Optimal cosine similarity threshold: 0.5420
+2026-11-26 21:41:50,895 - INFO - Starting TF-IDF cosine similarity scoring
+2026-11-26 21:41:50,895 - INFO - Dataset: data/annotated-index-test-sample.tsv
+2026-11-26 21:41:51,186 - INFO - TF-IDF: scored 10,000 name pairs
+2026-11-26 21:41:51,196 - INFO - TF-IDF: scored 20,000 name pairs
+2026-11-26 21:41:51,205 - INFO - TF-IDF: scored 30,000 name pairs
+2026-11-26 21:41:51,214 - INFO - TF-IDF: scored 40,000 name pairs
+2026-11-26 21:41:51,223 - INFO - TF-IDF: scored 50,000 name pairs
+2026-11-26 21:41:51,223 - INFO - Finished TF-IDF scoring: 50,000 name pairs
