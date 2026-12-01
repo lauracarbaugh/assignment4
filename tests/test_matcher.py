@@ -1,7 +1,7 @@
 from pathlib import Path
 
 import pytest
-
+from matcher.bin.main import fit_tfidf_vectorizer
 from matcher.name_matcher import (
     ExactMatchScorer,
     JaccardSimilarityScorer,
@@ -125,3 +125,22 @@ def test_tfidf_similarity():
                 comparisons[2].name2,
                 ngram_range=invalid_range
             )
+
+
+@pytest.mark.parametrize(
+    "ngram_range",
+    [
+        (0, 4),
+        (1, 5),
+        (4, 2),
+        (1,),
+        (1.5, 3),
+        None,
+        3,
+        (True, 4),
+    ],
+)
+def test_invalid_ngram_range(ngram_range):
+    """Verify that invalid n-gram ranges raise a ValueError."""
+    with pytest.raises(ValueError, match="ngram_range"):
+        fit_tfidf_vectorizer(ngram_range=ngram_range)

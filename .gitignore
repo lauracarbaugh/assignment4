@@ -11,3 +11,11 @@ __pycache__/
 # Virtual environments
 .venv/
 venv/
+
+# Package installation and build files
+*.egg-info/
+build/
+dist/
+
+# Pytest cache
+.pytest_cache/

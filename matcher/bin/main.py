@@ -347,14 +347,15 @@ def fit_tfidf_vectorizer(
     """Fit a TF-IDF vectorizer using unique training names."""
 
     if (
-        len(ngram_range) != 2
-        or not all(isinstance(n, int) for n in ngram_range)
+        not isinstance(ngram_range, (tuple, list))
+        or len(ngram_range) != 2
+        or not all(type(n) is int for n in ngram_range)
         or not 1 <= ngram_range[0] <= ngram_range[1] <= 4
     ):
         raise ValueError(
             "ngram_range must contain two integers between 1 and 4 "
             "in ascending order."
-        )
+    )
 
     unique_names = set()
 

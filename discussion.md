@@ -6,7 +6,9 @@ The dataset contains politician names collected from Wikidata using SPARQL. The 
 
 Exact matching achieved a precision of 1.0000, recall of 0.0870, and F1 score of 0.1600. Although the algorithm correctly classified every predicted match, it only identified 2 of the 23 actual matches in the sampled testing dataset. This demonstrates the limitations of exact matching when names differ in spelling.
 
-The data was split 80/20 by unique query names using a random seed of 5400.
+The table summarizes the final performance of
+each matching algorithm on the sampled testing dataset
+using optimized thresholds where applicable.
 
 | Matching Algorithm | Precision | Recall | F1 |
 |---|---:|---:|---:|
@@ -27,7 +29,7 @@ A threshold of 1.0 requires identical sets of characters, which would likely inc
 
 ## Part E
 
-Increasing the threshold from 0.5 to 0.7222 improved the F1 score from 0.0182 to 0.2105. Precision increased substantially, while recall decreased, demonstrating the trade-off between precision and recall.
+Increasing the threshold from 0.5 to 0.7222 improved the F1 score from 0.0182 to 0.2105. Precision increased substantially, while recall decreased, demonstrating the trade-off between precision and recall. 
 
 ![Jaccard Precision and Recall by Threshold](jaccard_threshold.png)
 
@@ -44,20 +46,19 @@ Character n-grams allow us to capture partial similarities between names that di
 
 ## Dataset Sampling
 
-Due to the size of the original dataset, I randomly sampled 10% of both the training and testing datasets after performing the 80/20 split based on unique query names. I used a random seed of 5400 to ensure reproducibility. The resulting training dataset contains 200,000 observations with 66 positive matches, while the testing dataset contains 50,000 observations with 23 positive matches. The same sampled datasets are used to evaluate all four matching algorithms to ensure consistent comparisons.
+Due to the size of the original dataset, I randomly sampled 10% of both the training and testing datasets after performing the 80/20 split based on unique query names. I used a random seed of 5400 to ensure reproducibility. The resulting training dataset contains 200,000 observations with 66 positive matches, while the testing dataset contains 50,000 observations with 23 positive matches. 
 
 ## TF-IDF and Cosine Similarity Results
 
-The TF-IDF vectorizer was fitted on 10,120 unique training names
-using character n-grams of lengths 1–4, resulting in 43,406 features.
-
-The optimal threshold was 0.5420, resulting in a precision of
-0.8000, recall of 0.5217, and F1 score of 0.6316 on the sampled
+The TF-IDF vectorizer was fitted on 10,120 unique training names using character n-grams of lengths 1–4, resulting in 43,406 features. The optimal threshold was 0.5420, resulting in a precision of 0.8000, recall of 0.5217, and F1 score of 0.6316 on the sampled
 testing dataset.
 
-Cosine similarity achieved the highest F1 score of all four
-algorithms, suggesting that weighting shared character sequences
-improves name matching. However, the small number of positive
-matches should be considered when interpreting these results.
+Cosine similarity achieved the highest F1 score of all four algorithms, suggesting that weighting shared character sequences
+improves name matching. However, the small number of positive matches should be considered when interpreting these results.
 
 ![Cosine Similarity Threshold Optimization](cosine_threshold.png)
+
+
+## Part K: English-Chinese Name Matching
+
+The SPARQL results show that English and Chinese names differ in characters, length, and punctuation, making character-based matching difficult. One approach would be to translate Chinese names into the Latin alphabet or to use a multilingual dictionary. 
